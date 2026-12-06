@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fbf7ef;
+  --surface: #fffaf2;
+  --panel: #ffffff;
+  --text: #28231f;
+  --muted: #746c64;
+  --border: #e3d8cb;
+  --accent: #b86f4d;
+  --accent-strong: #8f4c33;
+  --soft: #f1e6da;
+}
+
+.dark {
+  --background: #161412;
+  --surface: #211e1b;
+  --panel: #25211e;
+  --text: #f7efe4;
+  --muted: #c2b6aa;
+  --border: #3b342f;
+  --accent: #c77b57;
+  --accent-strong: #e0a07f;
+  --soft: #2f2924;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--border) 42%, transparent) 1px, transparent 1px),
+    linear-gradient(0deg, color-mix(in srgb, var(--border) 36%, transparent) 1px, transparent 1px),
+    var(--background);
+  background-size: 44px 44px;
+  color: var(--text);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.warli-band {
+  background-image:
+    radial-gradient(circle at 12px 12px, color-mix(in srgb, var(--accent) 52%, transparent) 1.5px, transparent 2px),
+    linear-gradient(135deg, transparent 47%, color-mix(in srgb, var(--accent) 40%, transparent) 48%, color-mix(in srgb, var(--accent) 40%, transparent) 52%, transparent 53%);
+  background-size: 28px 28px;
+}
