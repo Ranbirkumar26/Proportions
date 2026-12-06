@@ -40,20 +40,20 @@ system.json            FitVTON checkpoint configuration
 ## Commands
 
 ```bash
-npm install
-npm run dev
-npm run lint
-npm run typecheck
-npm run test
-npm run build
+pnpm install
+pnpm dev
+pnpm lint
+pnpm typecheck
+pnpm test
+pnpm build
 ```
 
 Run from app folder if preferred:
 
 ```bash
 cd apps/web
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
 ## Configuration
@@ -91,13 +91,13 @@ set -a
 source .env.staging
 set +a
 
-npm run stage:supabase
+pnpm stage:supabase
 ```
 
 If the migration already exists on staging:
 
 ```bash
-SUPABASE_SKIP_MIGRATION=1 npm run stage:supabase
+SUPABASE_SKIP_MIGRATION=1 pnpm stage:supabase
 ```
 
 Pass criteria:
